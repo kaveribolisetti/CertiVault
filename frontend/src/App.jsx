@@ -6,7 +6,7 @@ import { QRCodeCanvas } from "qrcode.react";
 import AdminDashboard from "./AdminDashboard";
 import "./App.css";
 
-const API = "http://localhost:5000/api/certificates";
+const API = "https://certivault-ka5d.onrender.com/api/certificates";
 
 function App() {
 
@@ -60,7 +60,7 @@ const handleAuth = async (e) => {
       authMode === "login" ? "login" : "register";
 
     const response = await fetch(
-      `http://localhost:5000/api/auth/${endpoint}`,
+      `https://certivault-ka5d.onrender.com/api/auth/${endpoint}`,
       {
         method: "POST",
         headers: {

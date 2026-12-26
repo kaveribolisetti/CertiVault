@@ -28,9 +28,9 @@ function AdminDashboard({ user, onLogout }) {
                     usersResponse,
                     certificatesResponse
                 ] = await Promise.all([
-                    fetch("http://localhost:5000/api/admin/stats", { headers }),
-                    fetch("http://localhost:5000/api/admin/users", { headers }),
-                    fetch("http://localhost:5000/api/admin/certificates", { headers })
+                    fetch("https://certivault-ka5d.onrender.com/api/admin/stats", { headers }),
+                    fetch("https://certivault-ka5d.onrender.com/api/admin/users", { headers }),
+                    fetch("https://certivault-ka5d.onrender.com/api/admin/certificates", { headers })
                 ]);
 
                 const statsData = await statsResponse.json();
@@ -184,7 +184,7 @@ function AdminDashboard({ user, onLogout }) {
                 const token = localStorage.getItem("token");
 
                 const response = await fetch(
-                    `http://localhost:5000/api/admin/certificates/view/${cert._id}`,
+                    `https://certivault-ka5d.onrender.com/api/admin/certificates/view/${cert._id}`,
                     {
                         headers: {
                             Authorization: `Bearer ${token}`
@@ -215,7 +215,7 @@ function AdminDashboard({ user, onLogout }) {
                 const token = localStorage.getItem("token");
 
                 const response = await fetch(
-                    `http://localhost:5000/api/admin/certificates/view/${cert._id}`,
+                    `https://certivault-ka5d.onrender.com/api/admin/certificates/view/${cert._id}`,
                     {
                         headers: {
                             Authorization: `Bearer ${token}`
@@ -264,7 +264,7 @@ function AdminDashboard({ user, onLogout }) {
             const token = localStorage.getItem("token");
 
             const response = await fetch(
-                `http://localhost:5000/api/admin/certificates/${cert._id}`,
+                `https://certivault-ka5d.onrender.com/api/admin/certificates/${cert._id}`,
                 {
                     method: "DELETE",
                     headers: {
