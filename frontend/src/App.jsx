@@ -635,7 +635,7 @@ return (
     <h4>Certificate Verification QR</h4>
 
     <QRCodeCanvas
-        value={`http://localhost:5173/verify/${cert.verificationId}`}
+        value={`${window.location.origin}/verify/${cert.verificationId}`}
         size={160}
         level="H"
     />
